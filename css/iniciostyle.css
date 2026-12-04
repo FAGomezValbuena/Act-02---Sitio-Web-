@@ -1,0 +1,208 @@
+/* ---------- Colores y fuentes (variables) ---------- */
+:root {
+  --navy: #172b3a;
+  --navy-deep: #0d1d29;
+  --logo-navy: #05273a;
+  --teal: #56a6a0;
+  --teal-dark: #287d78;
+  --logo-teal: #019b9d;
+  --ink: #172b3a;
+  --muted: #667780;
+  --paper: #f4f6f6;
+  --line: #dce4e5;
+  --fondo-suave: #e9f0ee;
+}
+
+/* ---------- Estilos generales ---------- */
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.65;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Manrope', sans-serif;
+  letter-spacing: -.03em;
+  line-height: 1.15;
+}
+
+h2 { font-size: clamp(1.9rem, 4vw, 2.8rem); }
+
+/* Palabra resaltada en color (sin cursiva) */
+em { font-style: normal; color: var(--teal); }
+
+/* Texto pequeño sobre cada título */
+.etiqueta {
+  color: var(--teal-dark);
+  font-size: .75rem;
+  font-weight: 800;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.seccion { padding: 80px 0; }
+.fondo-suave { background: var(--fondo-suave); }
+.fondo-blanco { background: #fff; }
+.texto-suave { color: var(--muted); }
+
+/* ---------- Botones (sobre los de Bootstrap) ---------- */
+.btn { border-radius: 999px; font-weight: 700; padding: 10px 24px; }
+.btn-teal { background: var(--teal); color: #09232d; border: 0; }
+.btn-teal:hover { background: #70bbb5; color: #09232d; }
+.btn-navy { background: var(--logo-navy); color: #fff; border: 0; }
+.btn-navy:hover { background: var(--teal-dark); color: #fff; }
+.btn-borde { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,.6); }
+.btn-borde:hover { background: rgba(255,255,255,.12); color: #fff; }
+
+/* ---------- Barra de navegación ---------- */
+.barra {
+  background: rgba(255,255,255,.97);
+  border-bottom: 1px solid var(--line);
+}
+.barra .navbar-brand { display: flex; align-items: center; gap: 12px; }
+.barra .logo-menu { height: 56px; width: auto; }
+.barra .marca-texto { display: flex; flex-direction: column; line-height: 1.2; }
+.barra .marca-texto strong {
+  font: 800 1rem 'Manrope', sans-serif;
+  color: var(--logo-navy);
+}
+.barra .marca-texto small {
+  font-size: .55rem; font-weight: 600; letter-spacing: .18em;
+  color: var(--logo-teal);
+}
+.barra .nav-link { font-weight: 500; color: var(--navy); }
+.barra .nav-link:hover { color: var(--logo-teal); }
+.barra .nav-link.active {
+  color: var(--logo-teal);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 8px;
+}
+
+/* ---------- Carrusel ---------- */
+.carrusel img { height: 520px; object-fit: cover; }
+
+.carrusel .carousel-caption {
+  text-align: left;
+  left: 8%; right: 8%;
+  bottom: auto; top: 50%;
+  transform: translateY(-50%);
+}
+.carrusel .carousel-caption h1,
+.carrusel .carousel-caption h2 {
+  font-size: clamp(2.2rem, 6vw, 4.5rem);
+  letter-spacing: -.05em;
+  margin-bottom: 10px;
+}
+.carrusel .frase {
+  font: 700 clamp(1.1rem, 2.5vw, 1.6rem) 'Manrope', sans-serif;
+  color: #7cc8c2;
+  margin-bottom: 8px;
+}
+.carrusel .carousel-caption p.detalle { max-width: 520px; color: #d0dce1; }
+
+/* En pantallas grandes el texto ocupa solo la mitad izquierda para no tapar el dibujo */
+@media (min-width: 992px) {
+  .carrusel .carousel-caption { right: 48%; }
+}
+
+/* ---------- Tarjetas de servicios ---------- */
+.tarjeta-servicio {
+  border: 1px solid #e4ebea;
+  border-radius: 18px;
+  box-shadow: 0 8px 28px rgba(23,43,58,.05);
+  transition: transform .25s, box-shadow .25s;
+}
+.tarjeta-servicio:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 50px rgba(16,39,53,.12);
+}
+.tarjeta-servicio img {
+  border-radius: 12px;
+  border: 1px solid #e4ebea;
+}
+.tarjeta-servicio .card-title {
+  color: var(--teal-dark);
+  font-size: 1.15rem;
+  text-align: center;
+}
+.tarjeta-servicio .card-text { font-size: .9rem; color: var(--muted); }
+.enlace-flecha { font-size: .85rem; font-weight: 700; color: var(--teal-dark); text-decoration: none; }
+.enlace-flecha:hover { text-decoration: underline; }
+
+/* ---------- Sección "El estudio" ---------- */
+.estudio { background: var(--navy); color: #fff; }
+.estudio .etiqueta { color: #80c6c0; }
+.estudio .caja-logo {
+  background: #fff;
+  border-radius: 22px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 25px 60px rgba(0,0,0,.25);
+}
+.estudio .caja-logo img { max-width: 100%; height: auto; }
+.estudio .caja-logo span {
+  display: block; margin-top: 18px;
+  font-size: .65rem; letter-spacing: .2em;
+  color: var(--teal-dark); font-weight: 700;
+}
+.estudio p { color: #c4d1d5; }
+.estudio .compromiso {
+  border-left: 3px solid var(--teal);
+  padding-left: 16px;
+  color: #fff;
+  font-weight: 600;
+}
+.estudio ul { color: #c4d1d5; padding-left: 20px; }
+.estudio li { margin-bottom: 6px; }
+
+/* ---------- Sección "Cómo trabajamos" ---------- */
+.paso { border-top: 2px solid #b9cfcc; padding-top: 18px; height: 100%; }
+.paso .numero { font: 800 1.9rem 'Manrope', sans-serif; color: var(--teal); }
+.paso h3 { font-size: 1.1rem; margin: 10px 0; }
+.paso p { font-size: .9rem; color: var(--muted); }
+
+/* ---------- Pie de página (3 columnas) ---------- */
+.pie { background: var(--navy-deep); color: #fff; padding: 50px 0 20px; }
+.pie h4 {
+  font-size: .85rem; letter-spacing: .15em; text-transform: uppercase;
+  color: #83c9c3; margin-bottom: 16px;
+}
+.pie p, .pie li { font-size: .9rem; color: #b6c5cb; }
+.pie ul { list-style: none; padding: 0; margin: 0; }
+.pie li { margin-bottom: 8px; }
+.pie a { color: #d0dce1; text-decoration: none; }
+.pie a:hover { color: #83c9c3; text-decoration: underline; }
+.pie .logo-pie {
+  display: inline-block; background: #fff;
+  padding: 8px 12px; border-radius: 12px; margin-bottom: 14px;
+}
+.pie .logo-pie img { height: 44px; width: auto; }
+.pie .derechos {
+  border-top: 1px solid rgba(255,255,255,.12);
+  margin-top: 30px; padding-top: 16px;
+  font-size: .75rem; color: #8ea3ab; text-align: center;
+}
+
+/* ---------- Botón flotante de WhatsApp ---------- */
+.whatsapp-flotante {
+  position: fixed; right: 20px; bottom: 20px; z-index: 1030;
+  background: #0b7a6b; color: #fff; text-decoration: none;
+  padding: 12px 18px; border-radius: 999px;
+  font-size: .85rem; font-weight: 700;
+  box-shadow: 0 10px 28px rgba(5,39,58,.3);
+}
+.whatsapp-flotante:hover { background: #09665a; color: #fff; }
+
+/* ---------- Ajustes para pantallas pequeñas ---------- */
+@media (max-width: 767px) {
+  .seccion { padding: 55px 0; }
+  .carrusel img { height: 420px; }
+  .barra .marca-texto strong { font-size: .85rem; }
+  .barra .marca-texto small { font-size: .45rem; }
+  .barra .logo-menu { height: 44px; }
+}

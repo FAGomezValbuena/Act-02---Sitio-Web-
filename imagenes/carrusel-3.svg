@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" role="img" aria-label="Curvas de nivel y estación topográfica que representan el apoyo topográfico">
+<defs>
+  <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1d29"/><stop offset="1" stop-color="#294c43"/></linearGradient>
+  <pattern id="cuadricula" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern>
+</defs>
+<rect width="1600" height="640" fill="url(#fondo)"/>
+<rect width="1600" height="640" fill="url(#cuadricula)"/>
+<circle cx="1230" cy="320" r="230" fill="#56a6a0" fill-opacity=".18"/>
+<g transform="translate(1230 320)" fill="none" stroke="#9fd5d1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="0" cy="60" rx="190" ry="70"/><ellipse cx="0" cy="60" rx="130" ry="46"/><ellipse cx="0" cy="60" rx="70" ry="24"/><path d="M0 -20L-45 90M0 -20L45 90M0 -20V90"/><rect x="-28" y="-70" width="56" height="50" rx="8"/></g>
+</svg>

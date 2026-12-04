@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <!-- Hace que la página se adapte a celulares y tablets -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fausto A. Gómez V. | Estudio de Diseño y Tecnología. Desarrollo digital, diseño industrial, arquitectura y apoyo técnico topográfico.">
+  <title>Fausto A. Gómez V. | Estudio de Diseño y Tecnología</title>
+
+  <!-- Ícono de la pestaña -->
+  <link rel="icon" href="imagenes/favicon.svg" type="image/svg+xml">
+
+  <!-- Tipografías de Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 (CSS) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Nuestras hojas de estilo -->
+  <link rel="stylesheet" href="css/iniciostyle.css">
+</head>
+<body>
+
+  <!-- ---------- BARRA DE NAVEGACIÓN ---------- -->
+  <nav class="navbar navbar-expand-md sticky-top barra">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="imagenes/Logo_fav_figura.svg" alt="" class="logo-menu">
+        <span class="marca-texto">
+          <strong>FAUSTO A. GÓMEZ V.</strong>
+          <small>ESTUDIO DE DISEÑO Y TECNOLOGÍA</small>
+        </span>
+      </a>
+
+      <!-- Botón hamburguesa: aparece solo en celular -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="menuPrincipal">
+        <ul class="navbar-nav gap-md-3">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="pagina.html">Proyectos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ---------- CARRUSEL ---------- -->
+    <div id="carruselInicio" class="carousel slide carrusel" data-bs-ride="carousel" aria-label="Presentación del estudio">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Imagen 1"></button>
+        <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="1" aria-label="Imagen 2"></button>
+        <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="2" aria-label="Imagen 3"></button>
+      </div>
+      <div class="carousel-inner">
+
+      <!-- Imagen 1 -->
+      <div class="carousel-item active">
+        <img src="imagenes/carrusel-1.svg" class="d-block w-100" alt="Ventana de código que representa el desarrollo digital">
+        <div class="carousel-caption">
+          <p class="etiqueta text-info">Estudio de diseño y tecnología</p>
+          <h1>Diseño. Técnica. Tecnología.</h1>
+          <p class="frase">Transformamos ideas en soluciones.</p>
+          <p class="detalle d-none d-md-block">Integramos creatividad, conocimiento técnico y herramientas digitales para desarrollar proyectos adaptados a cada necesidad.</p>
+          <a class="btn btn-teal me-2" href="#servicios">Explorar especialidades</a>
+          <a class="btn btn-borde" href="pagina.html">Ver proyectos</a>
+        </div>
+      </div>
+
+      <!-- Imagen 2 -->
+      <div class="carousel-item">
+        <img src="imagenes/carrusel-2.svg" class="d-block w-100" alt="Cubo en perspectiva con cotas que representa el diseño">
+        <div class="carousel-caption">
+          <h2>Diseño industrial y arquitectónico</h2>
+          <p class="frase">Ideas que se pueden construir.</p>
+          <p class="detalle d-none d-md-block">Modelado 3D, planos y visualización para comunicar cada propuesta con claridad.</p>
+        </div>
+      </div>
+
+      <!-- Imagen 3 -->
+      <div class="carousel-item">
+        <img src="imagenes/carrusel-3.svg" class="d-block w-100" alt="Curvas de nivel y estación topográfica">
+        <div class="carousel-caption">
+          <h2>Apoyo técnico topográfico</h2>
+          <p class="frase">Información del terreno, bien representada.</p>
+          <p class="detalle d-none d-md-block">Apoyo en levantamientos, procesamiento de datos y elaboración de planos base.</p>
+        </div>
+      </div>
+
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carruselInicio" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carruselInicio" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+      </button>
+    </div>
+
+
+    <!-- ---------- SECCIÓN 1: SERVICIOS ---------- -->
+    <section class="seccion fondo-suave" id="servicios">
+      <div class="container">
+        <div class="row mb-5">
+          <div class="col-12 col-lg-6">
+            <p class="etiqueta">Qué hacemos</p>
+            <h2>Conocimiento que se <em>convierte en soluciones.</em></h2>
+          </div>
+          <div class="col-12 col-lg-6 align-self-end">
+            <p class="texto-suave mb-0">Cuatro áreas de trabajo conectadas por una misma forma de pensar: comprender a fondo el reto, diseñar una respuesta clara y llevarla a la práctica con criterio técnico.</p>
+          </div>
+        </div>
+
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+
+        <!-- Tarjeta: Desarrollo digital -->
+        <div class="col">
+          <article class="card h-100 p-3 tarjeta-servicio">
+            <h3 class="card-title mb-3">Desarrollo digital</h3>
+            <img src="imagenes/desarrollo-digital.svg" alt="Ventana de código con el símbolo &lt;/&gt;, que representa el desarrollo digital" class="img-fluid mb-3">
+            <div class="card-body p-0 d-flex flex-column">
+              <p class="card-text">Desarrollo web, soluciones de software y experiencias interactivas con videojuegos.</p>
+              <a class="enlace-flecha mt-auto" href="pagina.html#contacto">Consultar servicio →</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Tarjeta: Diseño industrial -->
+        <div class="col">
+          <article class="card h-100 p-3 tarjeta-servicio">
+            <h3 class="card-title mb-3">Diseño industrial</h3>
+            <img src="imagenes/diseno-industrial.svg" alt="Cubo en perspectiva con cotas y un engranaje, que representan el diseño industrial" class="img-fluid mb-3">
+            <div class="card-body p-0 d-flex flex-column">
+              <p class="card-text">Diseño de productos, mobiliario, modelado 3D y representación para comunicar ideas.</p>
+              <a class="enlace-flecha mt-auto" href="pagina.html#contacto">Consultar servicio →</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Tarjeta: Diseño arquitectónico -->
+        <div class="col">
+          <article class="card h-100 p-3 tarjeta-servicio">
+            <h3 class="card-title mb-3">Diseño arquitectónico</h3>
+            <img src="imagenes/diseno-arquitectonico.svg" alt="Fachada de un edificio con cota de medida, que representa el diseño arquitectónico" class="img-fluid mb-3">
+            <div class="card-body p-0 d-flex flex-column">
+              <p class="card-text">Planos, modelado tridimensional y visualización de propuestas arquitectónicas.</p>
+              <a class="enlace-flecha mt-auto" href="pagina.html#contacto">Consultar servicio →</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Tarjeta: Apoyo técnico topográfico -->
+        <div class="col">
+          <article class="card h-100 p-3 tarjeta-servicio">
+            <h3 class="card-title mb-3">Apoyo técnico topográfico</h3>
+            <img src="imagenes/apoyo-topografico.svg" alt="Curvas de nivel y estación topográfica sobre trípode, que representan el apoyo topográfico" class="img-fluid mb-3">
+            <div class="card-body p-0 d-flex flex-column">
+              <p class="card-text">Apoyo en levantamientos, procesamiento y representación de información del terreno.</p>
+              <a class="enlace-flecha mt-auto" href="pagina.html#contacto">Consultar servicio →</a>
+            </div>
+          </article>
+        </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ---------- SECCIÓN 2: EL ESTUDIO ---------- -->
+    <section class="seccion estudio" id="estudio">
+      <div class="container">
+        <div class="row align-items-center gy-5 gx-lg-5">
+
+          <div class="col-12 col-md-5">
+            <div class="caja-logo">
+              <img src="imagenes/Logo_fav.svg" alt="Logo FAV, Estudio de Diseño y Tecnología">
+              <span>DISEÑO · TÉCNICA · TECNOLOGÍA</span>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-7">
+            <p class="etiqueta">Sobre el estudio</p>
+            <h2>Una mirada <em>multidisciplinaria.</em></h2>
+            <p>Fausto A. Gómez V. reúne experiencia y formación en diseño, procesos técnicos y desarrollo tecnológico. El estudio conecta distintas disciplinas para abordar proyectos con una visión práctica, creativa y orientada a las necesidades del cliente.</p>
+            <ul>
+              <li>Desarrollo de sitios web y videojuegos.</li>
+              <li>Modelado 3D de productos, mobiliario y espacios.</li>
+              <li>Planos y representación de información técnica.</li>
+            </ul>
+            <p class="compromiso">Cada proyecto comienza escuchando. Cada solución se construye con claridad, criterio y atención al detalle.</p>
+            <a class="btn btn-teal mt-2" href="pagina.html#contacto">Conversemos →</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ---------- SECCIÓN 3: CÓMO TRABAJAMOS ---------- -->
+    <section class="seccion fondo-blanco" id="proceso">
+      <div class="container">
+        <div class="row mb-5">
+          <div class="col-12 col-lg-6">
+            <p class="etiqueta">Cómo trabajamos</p>
+            <h2>Un proceso claro, <em>de inicio a fin.</em></h2>
+          </div>
+          <div class="col-12 col-lg-6 align-self-end">
+            <p class="texto-suave mb-0">Definir qué se va a construir, en qué tiempos y bajo qué criterios evita reprocesos y mantiene el proyecto alineado con tu objetivo desde el primer día.</p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+
+        <div class="col-12 col-md-6 col-lg-3">
+          <article class="paso">
+            <span class="numero">01</span>
+            <h3>Diagnóstico y contexto</h3>
+            <p>Analizamos el problema real, las restricciones técnicas y el objetivo final antes de proponer algo.</p>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+          <article class="paso">
+            <span class="numero">02</span>
+            <h3>Alcance y hoja de ruta</h3>
+            <p>Definimos entregables, tiempos y criterios de aprobación para que sepas qué recibirás y cuándo.</p>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+          <article class="paso">
+            <span class="numero">03</span>
+            <h3>Ejecución con avances visibles</h3>
+            <p>Construimos por etapas con revisiones periódicas. Ves el progreso del código, el modelo o el plano.</p>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+          <article class="paso">
+            <span class="numero">04</span>
+            <h3>Entrega lista para operar</h3>
+            <p>Recibes el producto probado, la documentación técnica y los archivos editables acordados.</p>
+          </article>
+        </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ---------- PIE DE PÁGINA ---------- -->
+  <footer class="pie">
+    <div class="container">
+      <div class="row g-4">
+        
+        <div class="col-12 col-md-4">
+          <a class="logo-pie" href="index.html"><img src="imagenes/Logo_fav_figura.svg" alt="Logo FAV"></a>
+          <h4>Creador</h4>
+          <p><strong class="text-white">Fausto A. Gómez V.</strong><br>
+          Estudiante de Ingeniería de Software<br>
+          Bogotá D. C., Colombia<br>
+          WhatsApp: +57 320 807 3031</p>
+        </div>
+        
+        <div class="col-12 col-sm-6 col-md-4">
+          <h4>Redes sociales</h4>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">LinkedIn</a></li>
+            <li><a href="#">GitHub</a></li>
+            <li><a href="#">YouTube</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-12 col-sm-6 col-md-4">
+          <h4>Links de interés</h4>
+          <ul>
+            <li><a href="https://mina-segura.vercel.app" target="_blank" rel="noopener noreferrer">Proyecto Mina Segura</a></li>
+            <li><a href="https://fagomezvalbuena.github.io/Portafolio/" target="_blank" rel="noopener noreferrer">Portafolio de videojuegos Unity</a></li>
+            <li><a href="https://getbootstrap.com/docs/5.3/" target="_blank" rel="noopener noreferrer">Documentación de Bootstrap</a></li>
+            <li><a href="https://developer.mozilla.org/es/" target="_blank" rel="noopener noreferrer">MDN Web Docs</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="derechos mb-0">© 2026 Fausto A. Gómez V. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a class="whatsapp-flotante" href="https://wa.me/573208073031" target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp (se abre en una pestaña nueva)">WhatsApp</a>
+
+  <!-- Bootstrap 5 (JavaScript): hace funcionar el menú y el carrusel -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

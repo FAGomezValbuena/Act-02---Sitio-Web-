@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <!-- Hace que la página se adapte a celulares y tablets -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Proyectos, herramientas y contacto del Estudio de Diseño y Tecnología de Fausto A. Gómez V.">
+  <title>Proyectos | Fausto A. Gómez V.</title>
+
+  <!-- Ícono de la pestaña -->
+  <link rel="icon" href="imagenes/favicon.svg" type="image/svg+xml">
+
+  <!-- Tipografías de Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 (CSS) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Nuestras hojas de estilo -->
+  <link rel="stylesheet" href="css/iniciostyle.css">
+  <link rel="stylesheet" href="css/paginastyle.css">
+</head>
+<body>
+
+  <!-- ---------- BARRA DE NAVEGACIÓN ---------- -->
+  <nav class="navbar navbar-expand-md sticky-top barra">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="imagenes/Logo_fav_figura.svg" alt="" class="logo-menu">
+        <span class="marca-texto">
+          <strong>FAUSTO A. GÓMEZ V.</strong>
+          <small>ESTUDIO DE DISEÑO Y TECNOLOGÍA</small>
+        </span>
+      </a>
+
+      <!-- Botón hamburguesa: aparece solo en celular -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="menuPrincipal">
+        <ul class="navbar-nav gap-md-3">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="pagina.html">Proyectos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ---------- ENCABEZADO DE LA PÁGINA ---------- -->
+    <header class="encabezado-pagina">
+      <div class="container">
+        <p class="etiqueta">Página 2</p>
+        <h1>Proyectos y contacto</h1>
+        <p>Trabajos del estudio, las herramientas que usamos y la forma de escribirnos.</p>
+      </div>
+    </header>
+
+
+    <!-- ---------- SECCIÓN 1: PROYECTOS ---------- -->
+    <section class="seccion fondo-blanco" id="proyectos">
+      <div class="container">
+        <p class="etiqueta">Trabajo seleccionado</p>
+        <h2 class="mb-5">Proyectos que cuentan <em>lo que sabemos hacer.</em></h2>
+
+        <!-- Columnas Bootstrap: 1 en celular, 2 en tablet, 3 en escritorio -->
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+        <!-- Proyecto: Mina Segura -->
+        <div class="col">
+          <article class="card h-100 tarjeta-proyecto">
+            <div class="proyecto-imagen digital">WEB</div>
+            <div class="card-body">
+              <span class="categoria">Desarrollo digital</span>
+              <h3 class="card-title">Mina Segura</h3>
+              <p class="card-text"><strong>Sistema de monitoreo de gases:</strong> supervisión de concentraciones de gases y alertas de seguridad en entornos mineros.</p>
+              <p class="card-text mb-1"><strong>Credenciales de prueba:</strong></p>
+              <ul>
+              <li><strong>Administrador:</strong> admin@minasegura.com | Admin123</li>
+              <li><strong>Operador:</strong> operador@minasegura.com | Operador456</li>
+              </ul>
+            </div>
+            <div class="card-footer d-flex flex-wrap justify-content-between align-items-center gap-2">
+              <span class="estado">Proyecto en desarrollo</span>
+              <a class="enlace-flecha" href="https://mina-segura.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Ver proyecto Mina Segura (se abre en una pestaña nueva)">Ver proyecto ↗</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Proyecto: Portafolio de videojuegos Unity -->
+        <div class="col">
+          <article class="card h-100 tarjeta-proyecto">
+            <div class="proyecto-imagen digital">UNITY</div>
+            <div class="card-body">
+              <span class="categoria">Desarrollo digital</span>
+              <h3 class="card-title">Portafolio de videojuegos Unity</h3>
+              <p class="card-text"><strong>Desarrollo en Unity y C#:</strong> videojuegos y prototipos centrados en mecánicas jugables y gestión de recursos.</p>
+              <p class="card-text mb-1"><strong>Proyectos destacados:</strong></p>
+              <ul>
+              <li><strong>Below the Earth:</strong> supervivencia táctica.</li>
+              <li><strong>Taxi Night Ride:</strong> conducción arcade.</li>
+              <li><strong>Decay &amp; Soccer Game:</strong> plataformas y oleadas.</li>
+              </ul>
+            </div>
+            <div class="card-footer d-flex flex-wrap justify-content-between align-items-center gap-2">
+              <span class="estado">Portafolio activo</span>
+              <a class="enlace-flecha" href="https://fagomezvalbuena.github.io/Portafolio/" target="_blank" rel="noopener noreferrer" aria-label="Ver el portafolio de videojuegos Unity (se abre en una pestaña nueva)">Ver proyecto ↗</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Proyecto: Proyecto de diseño industrial -->
+        <div class="col">
+          <article class="card h-100 tarjeta-proyecto">
+            <div class="proyecto-imagen industrial">3D CAD</div>
+            <div class="card-body">
+              <span class="categoria">Diseño industrial</span>
+              <h3 class="card-title">Proyecto de diseño industrial</h3>
+              <p class="card-text"><strong>Desarrollo de producto y mobiliario:</strong> modelado 3D, detalle constructivo y fabricación en madera y metal.</p>
+              <p class="card-text mb-1"><strong>Alcance técnico (en preparación):</strong></p>
+              <ul>
+              <li><strong>Modelado CAD:</strong> piezas, ensambles y planos.</li>
+              <li><strong>Materialidad:</strong> selección estructural y acabados.</li>
+              </ul>
+            </div>
+            <div class="card-footer d-flex flex-wrap justify-content-between align-items-center gap-2">
+              <span class="estado">Ficha por completar</span>
+              <a class="enlace-flecha" href="https://fagomezvalbuena.github.io/Portafolio/" target="_blank" rel="noopener noreferrer" aria-label="Ver proyecto de diseño industrial (se abre en una pestaña nueva)">Ver proyecto ↗</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Proyecto: Proyecto arquitectónico -->
+        <div class="col">
+          <article class="card h-100 tarjeta-proyecto">
+            <div class="proyecto-imagen arquitectura">ARQUITECTURA</div>
+            <div class="card-body">
+              <span class="categoria">Arquitectura</span>
+              <h3 class="card-title">Proyecto arquitectónico</h3>
+              <p class="card-text"><strong>Documentación y visualización 3D:</strong> planimetría técnica, modelado BIM y renders de espacios arquitectónicos.</p>
+              <p class="card-text mb-1"><strong>Entregables previstos:</strong></p>
+              <ul>
+              <li><strong>Planimetría:</strong> plantas, cortes y detalles en AutoCAD y Revit.</li>
+              <li><strong>Visualización:</strong> iluminación, materiales y vistas.</li>
+              </ul>
+            </div>
+            <div class="card-footer d-flex flex-wrap justify-content-between align-items-center gap-2">
+              <span class="estado">Ficha por completar</span>
+              <a class="enlace-flecha" href="https://fagomezvalbuena.github.io/Portafolio/" target="_blank" rel="noopener noreferrer" aria-label="Ver proyecto arquitectónico (se abre en una pestaña nueva)">Ver proyecto ↗</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Proyecto: Trabajo de apoyo topográfico -->
+        <div class="col">
+          <article class="card h-100 tarjeta-proyecto">
+            <div class="proyecto-imagen topografia">TOPOGRAFÍA</div>
+            <div class="card-body">
+              <span class="categoria">Topografía</span>
+              <h3 class="card-title">Trabajo de apoyo topográfico</h3>
+              <p class="card-text"><strong>Levantamientos planimétricos y altimétricos:</strong> captura de datos en campo y representación cartográfica.</p>
+              <p class="card-text mb-1"><strong>Productos técnicos (en preparación):</strong></p>
+              <ul>
+              <li><strong>Trabajo de campo:</strong> georreferenciación y nivelación.</li>
+              <li><strong>Procesamiento:</strong> curvas de nivel y perfiles.</li>
+              </ul>
+            </div>
+            <div class="card-footer d-flex flex-wrap justify-content-between align-items-center gap-2">
+              <span class="estado">Ficha por completar</span>
+              <a class="enlace-flecha" href="https://fagomezvalbuena.github.io/Portafolio/" target="_blank" rel="noopener noreferrer" aria-label="Ver trabajo de apoyo topográfico (se abre en una pestaña nueva)">Ver proyecto ↗</a>
+            </div>
+          </article>
+        </div>
+
+        </div>
+        <p class="texto-suave small mt-4 mb-0">Las fichas se completarán con fotografías, alcances y resultados de proyectos reales. Los enlaces marcados como "por completar" son temporales.</p>
+      </div>
+    </section>
+
+
+    <!-- ---------- SECCIÓN 2: TABLA DE HERRAMIENTAS ---------- -->
+    <section class="seccion fondo-suave" id="herramientas">
+      <div class="container">
+        <p class="etiqueta">Recursos de trabajo</p>
+        <h2 class="mb-4">Herramientas para <em>dar forma a las ideas.</em></h2>
+        <p class="texto-suave mb-4">Tecnologías y programas utilizados según las necesidades y el alcance de cada proyecto.</p>
+
+        <!-- table-responsive: en celular la tabla se desliza de lado -->
+        <div class="table-responsive">
+          <table class="table table-striped table-hover tabla-herramientas mb-0">
+            <caption class="visually-hidden">Herramientas por especialidad</caption>
+            <thead>
+              <tr>
+                <th scope="col">Especialidad</th>
+                <th scope="col">Herramientas</th>
+                <th scope="col">Entregable típico</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Desarrollo digital</th>
+                <td>HTML, CSS, JavaScript, C#, Unity, Python, React, GitHub</td>
+                <td>Sitio web o videojuego funcional</td>
+              </tr>
+              <tr>
+                <th scope="row">Diseño industrial</th>
+                <td>Inventor, SolidWorks, Catia, Blender, Rhinoceros, V-Ray, KeyShot</td>
+                <td>Modelo 3D y planos de fabricación</td>
+              </tr>
+              <tr>
+                <th scope="row">Arquitectura</th>
+                <td>AutoCAD, Revit, SketchUp, Twinmotion, V-Ray, Illustrator y Photoshop</td>
+                <td>Planimetría y renders</td>
+              </tr>
+              <tr>
+                <th scope="row">Topografía</th>
+                <td>Equipos de campo, AutoCAD (dato de ejemplo)</td>
+                <td>Curvas de nivel y planos base</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ---------- SECCIÓN 3: VIDEO ---------- -->
+    <section class="seccion fondo-blanco" id="video">
+      <div class="container">
+        <div class="row align-items-center gy-5 gx-lg-5">
+
+          <div class="col-12 col-lg-6">
+            <!-- ratio ratio-16x9: el video mantiene su proporción en cualquier pantalla -->
+            <div class="ratio ratio-16x9 marco-video">              
+              <video controls preload="metadata">
+                <source src="imagenes/video-ejemplo.mp4" type="video/mp4">
+                Tu navegador no puede reproducir este video.
+              </video>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-6">
+            <p class="etiqueta">Conoce el estudio</p>
+            <h2>Así trabajamos <em>un proyecto.</em></h2>
+            <p class="texto-suave">En este video se mostrará el recorrido de un proyecto: desde la primera conversación hasta la entrega de los archivos finales.</p>
+            <ul class="texto-suave">
+              <li>Entender qué necesita el cliente.</li>
+              <li>Diseñar y modelar la propuesta.</li>
+              <li>Revisar avances y entregar.</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ---------- SECCIÓN 4: CONTACTO ---------- -->
+    <section class="seccion fondo-suave" id="contacto">
+      <div class="container">
+        <div class="row gy-5 gx-lg-5">
+
+          <div class="col-12 col-lg-6">
+            <p class="etiqueta">Iniciemos una conversación</p>
+            <h2>¿Tienes un proyecto en marcha o una idea por aterrizar?</h2>
+            <p class="texto-suave">Cuéntame qué buscas resolver: un desarrollo digital, un diseño industrial o arquitectónico, o un levantamiento en campo.</p>
+            <p class="datos-contacto">
+              <strong>FAUSTO A. GÓMEZ V.</strong><br>
+              <a href="https://wa.me/573208073031" target="_blank" rel="noopener noreferrer">WhatsApp: +57 320 807 3031 ↗</a>
+            </p>
+          </div>
+
+          <div class="col-12 col-lg-6">            
+            <form class="formulario" action="https://formspree.io/f/TU_CODIGO" method="post">
+              <div class="mb-3">
+                <label for="nombre" class="form-label">Nombre o empresa</label>
+                <input type="text" class="form-control" id="nombre" name="nombre" placeholder="¿Tu nombre o el de tu equipo?" required>
+              </div>
+              <div class="mb-3">
+                <label for="correo" class="form-label">Correo de contacto</label>
+                <input type="email" class="form-control" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" required>
+              </div>
+              <div class="mb-3">
+                <label for="servicio" class="form-label">Servicio de interés</label>
+                <select class="form-select" id="servicio" name="servicio" required>
+                  <option value="">Selecciona una especialidad</option>
+                  <option>Desarrollo digital</option>
+                  <option>Diseño industrial</option>
+                  <option>Diseño arquitectónico</option>
+                  <option>Apoyo técnico topográfico</option>
+                  <option>Otro / No estoy seguro</option>
+                </select>
+              </div>
+              <div class="mb-3">
+                <label for="mensaje" class="form-label">Cuéntame sobre tu proyecto</label>
+                <textarea class="form-control" id="mensaje" name="mensaje" rows="4" placeholder="Necesito desarrollar una web, modelar un producto en 3D..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-teal w-100">Enviar consulta</button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ---------- PIE DE PÁGINA ---------- -->
+  <footer class="pie">
+    <div class="container">
+      <div class="row g-4">
+        
+        <div class="col-12 col-md-4">
+          <a class="logo-pie" href="index.html"><img src="imagenes/Logo_fav_figura.svg" alt="Logo FAV"></a>
+          <h4>Creador</h4>
+          <p><strong class="text-white">Fausto A. Gómez V.</strong><br>
+          Estudiante de Ingeniería de Software<br>
+          Bogotá D. C., Colombia<br>
+          WhatsApp: +57 320 807 3031</p>
+        </div>
+       
+        <div class="col-12 col-sm-6 col-md-4">
+          <h4>Redes sociales</h4>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">LinkedIn</a></li>
+            <li><a href="#">GitHub</a></li>
+            <li><a href="#">YouTube</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-12 col-sm-6 col-md-4">
+          <h4>Links de interés</h4>
+          <ul>
+            <li><a href="https://mina-segura.vercel.app" target="_blank" rel="noopener noreferrer">Proyecto Mina Segura</a></li>
+            <li><a href="https://fagomezvalbuena.github.io/Portafolio/" target="_blank" rel="noopener noreferrer">Portafolio de videojuegos Unity</a></li>
+            <li><a href="https://getbootstrap.com/docs/5.3/" target="_blank" rel="noopener noreferrer">Documentación de Bootstrap</a></li>
+            <li><a href="https://developer.mozilla.org/es/" target="_blank" rel="noopener noreferrer">MDN Web Docs</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="derechos mb-0">© 2026 Fausto A. Gómez V. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a class="whatsapp-flotante" href="https://wa.me/573208073031" target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp (se abre en una pestaña nueva)">WhatsApp</a>
+
+  <!-- Bootstrap 5 (JavaScript): hace funcionar el menú y el carrusel -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
